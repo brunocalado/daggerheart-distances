@@ -1,4 +1,4 @@
-# Unreleased
+# 0.5.0
 
 - [Breaking][Changed] Requires Daggerheart 2.14.1 or later
 - [Fixed] On hexagonal grids, a target right at the edge of a range could get one range from the highlight and another from `getRange`, and its range could depend on which side of the source it stood; tokens are now measured by their real hexagonal size
