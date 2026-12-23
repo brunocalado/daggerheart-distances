@@ -119,7 +119,7 @@ Install it from the Foundry VTT module browser, or use this manifest link:
 https://github.com/brunocalado/daggerheart-distances/releases/latest/download/module.json
 ```
 
-It needs Foundry VTT v14 and the Daggerheart system 2.12.8 or later.
+It needs Foundry VTT v14 and the Daggerheart system 2.14.1 or later.
 
 ## Translations
 
