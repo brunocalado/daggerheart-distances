@@ -147,8 +147,6 @@ O histórico completo de alterações está no [CHANGELOG](../CHANGELOG.md).
 | :--- | :--- |
 | 💀 [**Adversary Manager**](https://github.com/brunocalado/daggerheart-advmanager) | Escale adversários instantaneamente e monte encontros equilibrados. |
 | 🖼️ [**Art Mapper**](https://github.com/brunocalado/dh-assets) | Atribui artes automaticamente aos compêndios do sistema, atores, tokens e conteúdo de módulos personalizados — mantendo seus visuais organizados e atualizados. |
-| 🐉 [**Colossus**](https://github.com/brunocalado/dh-colossus) | Gerencie encontros com chefões massivos de múltiplas partes com HP independente por parte e um único pool de stress compartilhado. |
-| 📦 [**Containers**](https://github.com/brunocalado/dh-containers) | Agrupe itens do inventário em contêineres recolhíveis — bolsas, baús, mochilas — para organizar as fichas de personagem. |
 | 💥 [**Critical**](https://github.com/brunocalado/daggerheart-critical) | Críticos animados. |
 | 💠 [**Custom Stat Tracker**](https://github.com/brunocalado/dh-new-stat-tracker) | Adicione rastreadores personalizados aos atores. |
 | ☠️ [**Death Moves**](https://github.com/brunocalado/daggerheart-death-moves) | Aprimora o momento do Movimento de Morte com uma interface dramática e automação completa. |
@@ -157,6 +155,7 @@ O histórico completo de alterações está no [CHANGELOG](../CHANGELOG.md).
 | 😱 [**Fear Tracker**](https://github.com/brunocalado/daggerheart-fear-tracker) | Adiciona uma barra deslizante animada com tokens de medo configuráveis à interface. |
 | 🧟 [**Horde**](https://github.com/brunocalado/dh-horde) | Divida tokens de horda em dezenas de tokens individuais e gerencie o movimento e os atributos automaticamente. |
 | 🎁 [**Mystery Box**](https://github.com/brunocalado/dh-mystery-box) | Introduz mecânicas de caixa misteriosa para saque aleatório e surpresas. |
+| 📝 [**Nice Sheets**](https://github.com/brunocalado/dh-nice-sheets) | Uma ficha de personagem alternativa com barra lateral de recursos, placas de atributos ranqueadas e a arte do personagem preenchendo o fundo. |
 | ⚡ [**Quick Actions**](https://github.com/brunocalado/daggerheart-quickactions) | Acesso rápido a mecânicas comuns como Dano por Queda, Tempo Livre, etc. |
 | 📜 [**Quick Rules**](https://github.com/brunocalado/daggerheart-quickrules) | Guia de referência rápido e acessível para as regras principais. |
 | 🤖 [**Resource Macros**](https://github.com/brunocalado/daggerheart-fear-macros) | Executa macros automaticamente quando os recursos de Medo, Esperança, Estresse, PV ou Armadura mudam. |
