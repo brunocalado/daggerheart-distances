@@ -64,6 +64,8 @@ function findMatchedRange(targetPoints, sortedRanges, sourceCenter, sourceRadius
  * Points are spread over the real footprint in pixels, not over whole grid squares: Daggerheart
  * sizes like Tiny (0.5) and Small (0.8) would otherwise be sampled as a full square, with most
  * points off the token. Integer sizes get exactly `resolution` points per square, as before.
+ * The footprint comes from the document because a hexagonal space is longer on one axis than
+ * `grid.size`; assuming a square one puts the points off the token's center.
  * @param {Token} token
  * @returns {{x: number, y: number}[]}
  */
@@ -72,8 +74,7 @@ export function getTokenSamplePoints(token) {
     const grid = canvas.scene.grid.size;
     const resolution = 4;
     const { x, y } = token.document;
-    const widthPx = token.document.width * grid;
-    const heightPx = token.document.height * grid;
+    const { width: widthPx, height: heightPx } = token.document.getSize();
 
     // At least `resolution` points per axis so small tokens still get a fair coverage reading.
     const cols = Math.max(resolution, Math.round(widthPx / (grid / resolution)));

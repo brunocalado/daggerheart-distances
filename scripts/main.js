@@ -65,16 +65,9 @@ class CombatDistances {
         if (source.id === target.id) return 'melee';
 
         const doc = source.document;
-        const gridSize = canvas.scene.grid.size;
-        // Document position rather than token.center: the placeable lags behind during movement
-        // animation, and the target's sample points already come from its document.
-        const center = {
-            x: doc.x + (doc.width * gridSize) / 2,
-            y: doc.y + (doc.height * gridSize) / 2
-        };
         const use3D = game.settings.get(MODULE_ID, 'calculationMode') !== 'flat';
         const range = measureRange({
-            center,
+            center: doc.getCenterPoint(),
             elevation: doc.elevation || 0,
             sizeSquares: Math.max(doc.width || 0, doc.height || 0)
         }, target, use3D);
